@@ -10,9 +10,10 @@ Money disappears in small amounts: a coffee, a cab, a subscription you forgot ab
 
 ## What it does for you
 
-- **Sorts your spending by itself.** It picks a category for each payment, learns when you correct it, and asks when it isn't sure.
+- **Sorts your spending by itself.** It picks a category for each payment, learns when you correct it, and asks when it isn't sure. Common Hindi names work too.
 - **Tells you if your money will last.** See whether you'll make it to your next income, with your bills already counted.
 - **Warns you early.** Budgets show how much is left and where the month is heading, before you go over.
+- **Helps you save up.** Name what you want and when, and see how much to put aside each month to get there.
 - **Catches what you'd miss.** Double charges, price rises, trials that turned into paid plans, and what your bank took in charges.
 - **Shows where it quietly goes.** Small payments added up, what changed since last month and which place is behind it.
 - **Remembers who still owes you.** Money you sent to people that hasn't come back, until you mark it settled.
@@ -20,9 +21,9 @@ Money disappears in small amounts: a coffee, a cab, a subscription you forgot ab
 - **Brings in your bank history.** Import a CSV statement, and payments you already added by hand are matched instead of counted twice.
 - **Handles more than one currency.** Keep accounts in 24 currencies and see one total.
 
-| Every payment, day by day | Budgets at a glance | Things worth checking |
-|---|---|---|
-| ![Transactions grouped by day](images/transactions.png) | ![Budgets with the amount left](images/budgets.png) | ![Will your money last, and charges to check](images/insights.png) |
+| Every payment, day by day | Budgets at a glance | Goals you save up for | Things worth checking |
+|---|---|---|---|
+| ![Transactions grouped by day](images/transactions.png) | ![Budgets with the amount left](images/budgets.png) | ![Savings goals with what is left to save](images/goals.png) | ![Will your money last, and charges to check](images/insights.png) |
 
 *Screenshots use made-up data.*
 
@@ -31,6 +32,7 @@ Money disappears in small amounts: a coffee, a cab, a subscription you forgot ab
 - You never enter your bank password or connect your bank account.
 - Your transactions are never sent to an outside AI service. The analysis runs on the app's own server.
 - Signing in takes your password and a code sent to your email.
+- On a shared device, you can stop the app from keeping an offline copy.
 - You can download your data or delete your account at any time.
 
 ## Predictions you can check
@@ -39,7 +41,7 @@ The app shows its working. Forecasts are tested against your own past and show h
 
 ## Coming next
 
-- An Android app that can add payments from bank SMS
+- An Android app
 - An iPhone app
 - A free plan, with a premium plan for people who want more
 
