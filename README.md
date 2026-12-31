@@ -1,12 +1,16 @@
-# Finance Dashboard
+<img src="images/icon.png" width="80" alt="Pennymoth logo">
+
+# Pennymoth
+
+by [Fiardia](https://fiardia.com)
 
 **Know where your money went, and where it's going.**
 
-Money disappears in small amounts: a coffee, a cab, a subscription you forgot about. Finance Dashboard puts every payment in one place, sorts it for you, and shows what the rest of the month is likely to look like.
+Money disappears in small amounts: a coffee, a cab, a subscription you forgot about. Pennymoth puts every payment in one place, sorts it for you, and shows what the rest of the month is likely to look like.
 
 ![Overview with total balance, a 30-day forecast and spending by category](images/overview.png)
 
-> In active development and not available to the public yet. The name, design and features may change. The code is private, so this page is an overview.
+> Pennymoth isn't open to the public yet. The code is private, so this page is an overview.
 
 ## What it does for you
 
@@ -19,7 +23,9 @@ Money disappears in small amounts: a coffee, a cab, a subscription you forgot ab
 - **Remembers who still owes you.** Money you sent to people that hasn't come back, until you mark it settled.
 - **Works without internet.** Add a payment anywhere. It's saved on your device and sent when you're back online.
 - **Brings in your bank history.** Import a CSV statement, and payments you already added by hand are matched instead of counted twice.
+- **Finds any payment.** Search by name, or filter by month, category and account.
 - **Handles more than one currency.** Keep accounts in 24 currencies and see one total.
+- **Fits your phone and your computer.** Install it from the browser, in dark or light.
 
 | Every payment, day by day | Budgets at a glance | Goals you save up for | Things worth checking |
 |---|---|---|---|
@@ -33,6 +39,7 @@ Money disappears in small amounts: a coffee, a cab, a subscription you forgot ab
 - Your transactions are never sent to an outside AI service. The analysis runs on the app's own server.
 - Signing in takes your password and a code sent to your email.
 - On a shared device, you can stop the app from keeping an offline copy.
+- There are no ads and no tracking, and your data is never sold.
 - You can download your data or delete your account at any time.
 
 ## Predictions you can check
@@ -43,11 +50,15 @@ The app shows its working. Forecasts are tested against your own past and show h
 
 - An Android app
 - An iPhone app
-- A free plan, with a premium plan for people who want more
+- A free plan, and a Premium plan that includes Insights
 
 ## Under the hood
 
 Python and Flask, PostgreSQL or SQLite, scikit-learn for the predictions, and plain JavaScript that installs to the home screen like an app. Automatic tests run on both databases with every update.
+
+## Contact
+
+Pennymoth is made by [Fiardia](https://fiardia.com). For questions, write to [support@pennymoth.com](mailto:support@pennymoth.com).
 
 ## License
 
