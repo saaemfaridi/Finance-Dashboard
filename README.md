@@ -49,7 +49,7 @@ The app shows its working. Forecasts are tested against your own past and show h
 ## Coming next
 
 - Android and iPhone apps, which are built and being tested
-- A free plan, and a Premium plan that includes Insights
+- A free plan that tells you if your money will last, and a Premium plan with the rest of Insights
 
 ## Under the hood
 
