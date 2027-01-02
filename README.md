@@ -1,6 +1,6 @@
 <img src="images/icon.png" width="80" alt="Pennymoth logo">
 
-# Pennymoth
+# [Pennymoth](https://pennymoth.fiardia.com)
 
 by [Fiardia](https://fiardia.com)
 
@@ -60,7 +60,7 @@ The app shows its working. Forecasts are tested against your own past and show h
 
 ## Contact
 
-Pennymoth is made by [Fiardia](https://fiardia.com). For questions, write to [support@pennymoth.com](mailto:support@pennymoth.com).
+Pennymoth is made by [Fiardia](https://fiardia.com). For questions, write to [support@fiardia.com](mailto:support@fiardia.com).
 
 ## License
 
